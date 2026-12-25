@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/build/
+
+# Environment & secrets
+.env
+.env.*
+backend/.env
+frontend/.env
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional: remove root package-lock.json if backend/frontend already have their own
+package-lock.json
